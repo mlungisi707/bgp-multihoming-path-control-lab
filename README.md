@@ -29,25 +29,17 @@ The lab answers four questions:
 3. What happens when a link fails?
 4. How does ENT make sure it never becomes a road between the two providers (a **route leak**)?
 
-```
-                         ISP-A (AS 200)
-                    Gi0/0             Gi0/1
-                 10.0.12.2           10.0.24.1
-                    /                     \
-              10.0.12.0/30            10.0.24.0/30
-                  /                         \
-              10.0.12.1                  10.0.24.2
-              Gi0/0                         Gi0/0
- ENT (AS 100)                                      INTERNET (AS 400)
- 198.51.100.0/24                                   203.0.113.0/24
-              Gi0/1                         Gi0/1
-              10.0.13.1                  10.0.34.2
-                  \                         /
-              10.0.13.0/30            10.0.34.0/30
-                    \                     /
-                 10.0.13.2           10.0.34.1
-                    Gi0/0             Gi0/1
-                         ISP-B (AS 300)
+```mermaid
+flowchart LR
+    ENT["<b>ENT</b><br/>AS 100<br/>198.51.100.0/24"]
+    ISPA["<b>ISP-A</b><br/>AS 200<br/>Provider A"]
+    ISPB["<b>ISP-B</b><br/>AS 300<br/>Provider B"]
+    INET["<b>INTERNET</b><br/>AS 400<br/>203.0.113.0/24"]
+
+    ENT ---|"10.0.12.0/30<br/>Gi0/0 .1 to Gi0/0 .2"| ISPA
+    ENT ---|"10.0.13.0/30<br/>Gi0/1 .1 to Gi0/0 .2"| ISPB
+    ISPA ---|"10.0.24.0/30<br/>Gi0/1 .1 to Gi0/0 .2"| INET
+    ISPB ---|"10.0.34.0/30<br/>Gi0/1 .1 to Gi0/1 .2"| INET
 ```
 
 | Router | AS | Role | Loopback0 (router ID) | Own network |
