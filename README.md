@@ -394,17 +394,7 @@ This lab is small on purpose. These are the limits, and what was and was not pro
 │   ├── ISP-A.cfg
 │   ├── ISP-B.cfg
 │   └── INTERNET.cfg
-└── images/
-    ├── 01-topology.png                           ├── 11-inbound-after-prepend.png
-    ├── 02-underlay-interfaces-and-ping.png       ├── 12-route-leak-before.png
-    ├── 03-ebgp-sessions-internet.png             ├── 13-route-leak-blocked.png
-    ├── 04-ebgp-end-to-end-ping.png               ├── 14-md5-wrong-password.png
-    ├── 05-bgp-table-two-paths-and-traceroute.png ├── 15-final-health-ent.png
-    ├── 06-oldest-path-wins-before.png            ├── 16-final-health-internet.png
-    ├── 07-local-pref-200-best-path.png           ├── 17-final-health-isp-b.png
-    ├── 08-failover-to-isp-b.png                  ├── 18-loopback-mask-symptom.png
-    ├── 09-failback-keeps-isp-a.png               ├── 19-loopback-mask-cause.png
-    ├── 10-inbound-before-prepend.png             └── 20-md5-needs-session-restart.png
+└── images/ 20 numbered evidence pictures
 ```
 
 Each `.cfg` file holds the parts of the running config that this lab built: the hostname, the interfaces, the BGP block and, on ENT, the prefix-list and the two route-maps. The factory lines of the IOSv image are not included. The MD5 password lines are comments (`! neighbor ... password <REMOVED>`), and all files were searched for the lab passwords before publishing.
