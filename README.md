@@ -495,6 +495,10 @@ Then type the correct word again and restart the session.
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F1B3D,100:F59E0B&height=140&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=24&fontColor=ffffff&fontAlignY=65)
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F1B3D,100:F59E0B&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20BGP%20Multihoming%20and%20Path%20Control%20Lab&descSize=14&descAlignY=78)
+
+</div>
 
 </div>
